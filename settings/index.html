@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Settings for OllysCoolWebsite">
+    <title>Settings - OllysCoolWebsite</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/settings.css">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+        </svg>
+    </button>
+
+    <header>
+        <h1 class="site-title">OllysCoolWebsite</h1>
+        <nav class="breadcrumb">
+            <a href="../index.html">Home</a> / <span>Settings</span>
+        </nav>
+    </header>
+
+    <main class="settings-page">
+        <div class="settings-container">
+            <!-- APPEARANCE SECTION -->
+            <section class="settings-section">
+                <h2>Appearance</h2>
+                <p>Customize how OllysCoolWebsite looks</p>
+
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Dark Mode</h3>
+                        <p>Toggle between light and dark themes</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="dark-mode-toggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Animations</h3>
+                        <p>Enable or disable UI animations</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="animations-toggle" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- GAMES SECTION -->
+            <section class="settings-section">
+                <h2>Games</h2>
+                <p>Configure game preferences</p>
+
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Default Game Action</h3>
+                        <p>Choose what happens when you click a game</p>
+                    </div>
+                    <select class="settings-select" id="default-game-action">
+                        <option value="iframe">Open in Player</option>
+                        <option value="newtab">Open in New Tab</option>
+                        <option value="aboutblank">about:blank Cloak</option>
+                    </select>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Auto Fullscreen</h3>
+                        <p>Automatically open games in fullscreen</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="auto-fullscreen-toggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Games Per Row</h3>
+                        <p>Number of game cards displayed per row</p>
+                    </div>
+                    <select class="settings-select" id="games-per-row">
+                        <option value="3">3 Games</option>
+                        <option value="4">4 Games</option>
+                        <option value="5" selected>5 Games</option>
+                        <option value="6">6 Games</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- PRIVACY SECTION -->
+            <section class="settings-section">
+                <h2>Privacy & Data</h2>
+                <p>Manage your data and privacy settings</p>
+
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Save History</h3>
+                        <p>Remember recently played games</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="save-history-toggle" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="settings-actions">
+                    <button class="settings-button danger" id="clear-data-btn">Clear All Data</button>
+                </div>
+            </section>
+
+            <!-- STATS SECTION -->
+            <section class="settings-section">
+                <h2>Statistics</h2>
+                <p>Your OllysCoolWebsite usage stats</p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="games-played-stat">0</div>
+                        <div class="stat-label">Games Played</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="time-spent-stat">0h</div>
+                        <div class="stat-label">Time Spent</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="visits-stat">0</div>
+                        <div class="stat-label">Total Visits</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT SECTION -->
+            <section class="settings-section">
+                <h2>About</h2>
+                <p>
+                    <strong>OllysCoolWebsite</strong><br>
+                    Version 1.0.0<br>
+                    Built with ❤️ for unblocked gaming and browsing
+                </p>
+                <div class="settings-actions">
+                    <button class="settings-button secondary" onclick="window.location.href='../information/index.html'">
+                        Learn More
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 OllysCoolWebsite</p>
+    </footer>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/settings.js"></script>
+</body>
+</html>

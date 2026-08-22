@@ -1,0 +1,208 @@
+/* ========================================
+   OLLYSCOOLWEBSITE - PROXIES PAGE STYLES
+   ========================================
+
+   This stylesheet contains all styling for the proxies page.
+   Easy to customize button colors, sizes, and add background images.
+======================================== */
+
+/* PROXIES PAGE LAYOUT */
+.proxies-page {
+    padding: 50px 20px;
+    min-height: calc(100vh - 200px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* PROXIES CONTAINER */
+.proxies-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* INDIVIDUAL PROXY BUTTON */
+.proxy-button {
+    /* SIZE - Change these to adjust button dimensions */
+    width: 350px;
+    height: 450px;
+
+    /* APPEARANCE */
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--accent-color) 100%);
+    border-radius: 20px;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+
+    /* LAYOUT */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+    /* EFFECTS */
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.proxy-button:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.proxy-button:active {
+    transform: translateY(-5px) scale(1.01);
+}
+
+/* BACKGROUND IMAGE LAYER (Optional) */
+.proxy-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.3;
+    transition: opacity 0.4s ease;
+}
+
+.proxy-button:hover .proxy-bg {
+    opacity: 0.5;
+}
+
+/*
+TO ADD BACKGROUND IMAGES:
+1. Uncomment the .proxy-bg div in the HTML
+2. Add your image path in the style attribute:
+   style="background-image: url('../assets/your-image.jpg');"
+
+Example in HTML:
+<div class="proxy-bg" style="background-image: url('../assets/space-bg.jpg');"></div>
+*/
+
+/* PROXY CONTENT CONTAINER */
+.proxy-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 30px 20px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+}
+
+/* PROXY ICON */
+.proxy-icon {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.proxy-icon svg {
+    width: 80px;
+    height: 80px;
+    stroke: var(--header-color);
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.5));
+    transition: transform 0.3s ease;
+}
+
+.proxy-button:hover .proxy-icon svg {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* PROXY TEXT - POSITIONED AT BOTTOM */
+.proxy-text {
+    text-align: center;
+    width: 100%;
+}
+
+.proxy-text h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--header-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+/* SPECIFIC PROXY BUTTON COLORS */
+/* You can customize each button's color here */
+
+.space-proxy {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.interstellar-proxy {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+/* PROXY INFO SECTION */
+.proxy-info {
+    margin-top: 50px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.proxy-info p {
+    color: var(--text-color);
+    font-size: 1.1rem;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.proxy-info .note {
+    font-size: 0.9rem;
+    color: rgba(234, 234, 234, 0.6);
+    font-style: italic;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .proxies-container {
+        gap: 30px;
+    }
+
+    .proxy-button {
+        width: 280px;
+        height: 380px;
+    }
+
+    .proxy-icon svg {
+        width: 60px;
+        height: 60px;
+    }
+
+    .proxy-text h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .proxy-button {
+        width: 250px;
+        height: 350px;
+    }
+
+    .proxy-icon svg {
+        width: 50px;
+        height: 50px;
+    }
+
+    .proxy-text h2 {
+        font-size: 1.3rem;
+    }
+
+    .proxy-info p {
+        font-size: 1rem;
+    }
+}

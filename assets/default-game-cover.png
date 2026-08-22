@@ -1,0 +1,31 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#0f3460"/>
+
+  <!-- Game controller icon -->
+  <g transform="translate(100, 120)">
+    <!-- Controller body -->
+    <rect x="20" y="40" width="160" height="80" rx="20" fill="#e94560"/>
+
+    <!-- D-pad -->
+    <rect x="40" y="65" width="12" height="30" fill="#fff"/>
+    <rect x="34" y="71" width="24" height="18" fill="#fff"/>
+
+    <!-- Buttons -->
+    <circle cx="140" cy="70" r="8" fill="#fff"/>
+    <circle cx="160" cy="70" r="8" fill="#fff"/>
+    <circle cx="140" cy="90" r="8" fill="#fff"/>
+    <circle cx="160" cy="90" r="8" fill="#fff"/>
+
+    <!-- Center details -->
+    <rect x="85" y="70" width="30" height="20" rx="3" fill="#1a1a2e"/>
+  </g>
+
+  <!-- "No Cover" text -->
+  <text x="200" y="250" font-family="Arial, sans-serif" font-size="24" fill="#eaeaea" text-anchor="middle">
+    No Cover
+  </text>
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="16" fill="#eaeaea" text-anchor="middle" opacity="0.7">
+    Available
+  </text>
+</svg>

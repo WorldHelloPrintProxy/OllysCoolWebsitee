@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play games on OllysCoolWebsite">
+    <title>Playing Game - OllysCoolWebsite</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/game-player.css">
+</head>
+<body>
+    <header>
+        <h1 class="site-title">OllysCoolWebsite</h1>
+    </header>
+
+    <main class="player-container">
+        <!-- SIDEBAR WITH CONTROLS -->
+        <aside id="game-sidebar" class="game-sidebar">
+            <div class="sidebar-header">
+                <h2 id="current-game-title">Game Title</h2>
+                <p id="current-game-author" class="game-author-info">by Unknown</p>
+            </div>
+
+            <div class="sidebar-controls">
+                <!-- OPEN IN NEW TAB BUTTON -->
+                <button id="newtab-btn" class="control-btn newtab-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    <span>Open in New Tab</span>
+                </button>
+
+                <!-- ABOUT:BLANK BUTTON (Bypass restrictions) -->
+                <button id="aboutblank-btn" class="control-btn aboutblank-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="9" y1="9" x2="15" y2="15"></line>
+                        <line x1="15" y1="9" x2="9" y2="15"></line>
+                    </svg>
+                    <span>about:blank Cloak</span>
+                </button>
+
+                <!-- FULLSCREEN BUTTON -->
+                <button id="fullscreen-btn" class="control-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+                    </svg>
+                    <span>Open in Fullscreen</span>
+                </button>
+
+                <!-- DOWNLOAD BUTTON -->
+                <button id="download-btn" class="control-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <span>Download as HTML</span>
+                </button>
+
+                <!-- CLOSE BUTTON -->
+                <button id="close-btn" class="control-btn close-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                    <span>Close Game</span>
+                </button>
+            </div>
+
+            <!-- GAME INFO (Credits section) -->
+            <div class="game-info">
+                <h3>Game Information</h3>
+                <div class="info-row">
+                    <span class="info-label">Game ID:</span>
+                    <span class="info-value" id="game-id-display">—</span>
+                </div>
+                <div class="info-row" id="game-author-row" style="display: none;">
+                    <span class="info-label">Created by:</span>
+                    <span class="info-value" id="game-author-display">—</span>
+                </div>
+                <div class="info-row" id="game-tags-row" style="display: none;">
+                    <span class="info-label">Tags:</span>
+                    <span class="info-value" id="game-tags-display">—</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- GAME IFRAME CONTAINER -->
+        <div id="game-frame-container" class="game-frame-container">
+            <iframe
+                id="game-iframe"
+                class="game-iframe"
+                title="Game Player"
+                sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
+                allowfullscreen>
+            </iframe>
+
+            <!-- LOADING OVERLAY -->
+            <div id="game-loading" class="game-loading">
+                <div class="spinner"></div>
+                <p>Loading game...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Load configuration and player script -->
+    <script src="../js/config.js"></script>
+    <script src="../js/game-player.js"></script>
+</body>
+</html>
